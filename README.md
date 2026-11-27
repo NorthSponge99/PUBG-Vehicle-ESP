@@ -9,8 +9,6 @@ Admin loader, PUBG, INSERT, F4. Windows 10/11, Steam.
 
 ## FAQ
 
-## FAQ
-
 **External or internal?** Read the first line.
 
 **Free?** Yes, no key.
@@ -21,11 +19,7 @@ Admin loader, PUBG, INSERT, F4. Windows 10/11, Steam.
 
 ## Architecture
 
-## Architecture
-
 The loader stays outside the client, reads through a handle and paints its own overlay. Nothing is injected, so a game crash never takes the tool with it.
-
-## Visual tuning
 
 ## Visual tuning
 
@@ -39,13 +33,9 @@ The loader stays outside the client, reads through a handle and paints its own o
 
 ## Compatibility
 
-## Compatibility
-
 - Windows 10 21H2 and newer, Windows 11
 - borderless and windowed fullscreen
 - 16:9 and 21:9, DPI up to 150%
-
-## Troubleshooting
 
 ## Troubleshooting
 
@@ -58,8 +48,6 @@ The loader stays outside the client, reads through a handle and paints its own o
 **Values wrong after patch.** Offsets are version bound, wait for a new build.
 
 **OBS flicker.** Streamproof on plus game capture.
-
-## Notes
 
 ## Notes
 
